@@ -38,6 +38,7 @@ Other lines will be created regardless of the error.
 |Integration requires GST Tax code present in Fred Office| No GST Tax could be found in Fred Office||
 |Integration requires Tender with code 'ECOM' in POS|No ECOM Tender type could be found in Fred Office|
 |Optional fallback item with Code 'ECOM123' doesn't exist in POS|No ECOM123 fallback item exists|
+|API can't match the item bacsed in hqid and Barcode provided|HQID or Barcode not found. Falling back to ECOM123 item.|
 |Something went wrong while creating a POS transaction |Transaction failed to create|
 |Something went wrong while creating a POS transaction line |Transaction entry failed to create.|
 |Transaction Successful.|Transaction Successful.|
