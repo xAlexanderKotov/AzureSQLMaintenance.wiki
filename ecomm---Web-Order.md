@@ -1,6 +1,14 @@
 **Applied to:** 🟢 Fred Office, 🟢 RMS, 🟢 RMH, 🔴 Groups
+**Frequency:** Ad-hoc
 
-[[_TOC_]]
+# Overview
+
+# Usage Intentions
+
+APIs are provided to enable ... . 
+APIs are intended to be used in an ad-hoc/on-demand manner.
+
+Some words about user's workflow end to end?
 
 # Configuration
 
@@ -16,9 +24,32 @@ If API can't match the item message 'HQID [...] or Barcode [...] not found. Fall
 
 # Errors
 
+If an order line can't be created, API will return a reason why.
+Other lines will be created regardless of the error.
+
 |Reason | Message|
 |-|-|
 |POS is not configured in Fred Office| Store Operations database cannot be located in Fred Office Connector |
-|Item with Code 'ECOM123' doesn't exist in POS|No ECOM123 fallback item exists|
-|Tender with code 'ECOM' doesn't exist in POS|No ECOM Tender type could be found in Fred Office|
-|-|-|
+|Integration requires configured auto charge cashier in Fred Office|No auto charge cashier could be found in Fred Office|
+|Integration requires configured auto charge register | No auto charge register could be found in Fred Office||
+|Integration requires GST Tax code present in Fred Office| No GST Tax could be found in Fred Office||
+|Integration requires Tender with code 'ECOM' in POS|No ECOM Tender type could be found in Fred Office|
+|Optional fallback item with Code 'ECOM123' doesn't exist in POS|No ECOM123 fallback item exists|
+|Something went wrong while creating a POS transaction |Transaction failed to create|
+|Something went wrong while creating a POS transaction line |Transaction entry failed to create.|
+|Transaction Successful.|Transaction Successful.|
+
+# Development Portal
+Detailed information to start developing using the Ecomm API is available at https://dev.fred.com.au/
+
+You may require the provision of the following Subscription information.
+
+# Keys and Subscriptions
+To access the API you need two details:
+
+Subscription Key (Ocp-Apim-Subscription-Key)
+Fred Access Key (FredAccessKey)
+The Subscription key provides access to an API. This will remain the same for the Dev API, regardless of the data accessed. The Fred Access Key provides access to Data. This will differ per store.
+
+# Related Pages
+[[Keys, Subscriptions and Parameters|Keys, Subscriptions and Parameters]]
