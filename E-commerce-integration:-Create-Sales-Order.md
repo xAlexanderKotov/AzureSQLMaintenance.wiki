@@ -1,3 +1,4 @@
+
 **Applied to:** 🟢 Fred Office, 🟢 RMS, 🟢 RMH, 🔴 Groups
 
 **Frequency:** Ad-hoc
@@ -5,6 +6,10 @@
 ***
 
 # Overview
+API creates a sales order in RMS/RMH to mimic the sales transaction. This uses a specific tender and require knowledge of which POS register to process this to.
+Products are located via HQID first, then Barcode second.
+Once a match is established, no further matching attempts will be provided.
+Unmatched items (where the local item cannot be found) will not be added to the sale.
 
 # Usage Intentions
 
