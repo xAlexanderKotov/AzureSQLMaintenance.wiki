@@ -28,7 +28,7 @@ If API can't match the item message 'HQID [...] or Barcode [...] not found. Fall
 # Errors
 
 If an order line can't be created, API will return a reason why.
-Other lines will be created regardless of the error.
+The remaining lines will continue to be processed.
 
 |Reason | Message|
 |-|-|
