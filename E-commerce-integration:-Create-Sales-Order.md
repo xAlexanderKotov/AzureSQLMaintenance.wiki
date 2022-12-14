@@ -20,6 +20,24 @@ Some words about user's workflow end to end?
 
 # Configuration
 
+The following needs to be configured for eCom sales to be processed: 
+
+* Auto Charge register set (in Fred Office)
+* Auto Chare Cashier set (in Fred Office)
+* Ecommerce Fallback item (in Fred Office)
+* Ecommerce Tender (in RMH / RMS)
+
+## Autocharge Register / Cashier 
+
+**Note:** these will usually already be configured due to script processing rules.
+
+* Load Fred Office and navigate to Tools => Script => Options 
+* Select the Autocharge Tab 
+
+Ensure that both the Autocharge Register and Autocharge Cashier are configured. 
+
+***
+
 1. Auto charge terminal
 1. Auto charge cashier
 1. ECOM Tender
@@ -27,7 +45,6 @@ Tender with code 'ECOM' should be manually created in POS
 If not configured, API will return error 500 and a message 'No ECOM Tender type could be found in Fred Office'
 1. Fallback item with code 'ECOM123'
 If not configured, API will return error 500 and a message 'No ECOM123 fallback item exists'
-
 If API can't match the item message 'HQID [...] or Barcode [...] not found. Falling back to ECOM123 item.' will be returned.
 
 # Errors
